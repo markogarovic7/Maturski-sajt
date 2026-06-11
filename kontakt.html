@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Veštačka Inteligencija</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Kontakt</h1>
+        <p>Stupite u kontakt sa autorom</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Početna</a>
+        <a href="o-nama.html">O nama</a>
+        <a href="kontakt.html">Kontakt</a>
+    </nav>
+
+    <div class="container">
+        <div class="table-wrapper" style="max-width: 600px; margin: 0 auto;">
+            <h2 class="section-title" style="color: white; margin-bottom: 20px;">Pošaljite poruku</h2>
+            
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="ime" style="color: #ff8fa3;">Ime i prezime:</label>
+                    <input type="text" id="ime" name="ime" placeholder="Unesite vaše ime" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email" style="color: #ff8fa3;">Email adresa:</label>
+                    <input type="email" id="email" name="email" placeholder="Unesite vaš email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="poruka" style="color: #ff8fa3;">Vaša poruka:</label>
+                    <textarea id="poruka" name="poruka" rows="5" placeholder="Unesite tekst poruke" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn-submit">Pošalji poruku</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
